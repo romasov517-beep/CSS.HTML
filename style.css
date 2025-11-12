@@ -1,0 +1,21 @@
+div {
+border: 3px , solid rgb(12, 168, 168);
+border-radius:10px;
+width: 800px
+}
+.title {
+  font-size:100px;
+  font-weight: 700;
+}
+
+button{
+   width:200px;
+    height: 50px;
+    color:rgb(43, 15, 70);
+    background: #a30303; 
+}
+img
+{
+width:500px;
+height:500px;
+}
